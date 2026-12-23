@@ -74,8 +74,8 @@ Software Engineering
 
 ## 📫 Connect With Me
 
-- GitHub: [YOUR_USERNAME](https://github.com/Aakaaqwrry111)
-- LinkedIn: [Your LinkedIn](https://www.linkedin.com/in/aakarshan-subedi-0366282a2/)
+- GitHub: [Aakaaqwrry111](https://github.com/Aakaaqwrry111)
+- LinkedIn: [aakarshan-subedi](https://www.linkedin.com/in/aakarshan-subedi-0366282a2/)
 
 ---
 *Always learning. Always building.*
