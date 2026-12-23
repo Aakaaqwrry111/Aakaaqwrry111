@@ -26,10 +26,19 @@ Currently exploring Machine Learning, Deep Learning, and building projects that 
 
 | Project | Description | Tech Stack |
 |---|---|---|
-| Project 1 | Short description of your project | Python |
-| Project 2 | Short description of your project | React |
-| Project 3 | Short description of your project | Python, ML |
-| Project 4 | Short description of your project | JavaScript |
+| [Nepal Hydro Sentinel](https://github.com/Aakaaqwrry111/nepal-hydro-sentinel) | Multi-hazard early-warning platform for Nepal's hydropower infrastructure. | Python, ML, React |
+| [HimalAI](https://github.com/Aakaaqwrry111/HimalAI-) | AI-powered Himalayan trekking platform with intelligent itineraries and real-time trail intelligence. | React, TypeScript, Firebase |
+| [Lvl UP](https://github.com/Aakaaqwrry111/edutech) | Gamified EdTech platform with AI-assisted learning and automatic quiz generation. | Next.js, Python, Gemini, Supabase |
+| [KuraVsKam](https://github.com/Aakaaqwrry111/kuravskam) | Civic-tech platform exploring political accountability and manifesto analysis in Nepal. | React, FastAPI |
+| [Gradient Descent](https://github.com/Aakaaqwrry111/gradientdescent1) | Exploring the mathematical foundations of machine learning optimization. | Python, Mathematics |
+
+## 📚 Learning & Experiments
+
+- [Linear Regression](https://github.com/Aakaaqwrry111/linearregression1) — Exploring supervised learning and predictive modeling.
+- [Principal Component Analysis](https://github.com/Aakaaqwrry111/PrincipalComponentAnalysis) — Dimensionality reduction using PCA.
+- [Pandas Fundamentals](https://github.com/Aakaaqwrry111/pandasfundamentals) — Data manipulation and analysis.
+- [NumPy Exercises](https://github.com/Aakaaqwrry111/numpyfinalexercise) — Numerical computing and array operations.
+- [Python Revision](https://github.com/Aakaaqwrry111/pythonrevision) — Core Python programming practice.
 
 ---
 
