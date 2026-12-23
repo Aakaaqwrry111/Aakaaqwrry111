@@ -78,4 +78,4 @@ Software Engineering
 - LinkedIn: [aakarshan-subedi](https://www.linkedin.com/in/aakarshan-subedi-0366282a2/)
 
 ---
-*Always learning. Always building.*
+*Always learning. Always building..*
